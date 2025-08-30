@@ -50,6 +50,8 @@ def list_home_town_items():
     }
 
     for key,value in home_town.items():
-        print(f'{key} = {value}')
+        home_town.items.append(f'{key} = {value}')
+        
+    return home_town_items
 
 list_home_town_items()
